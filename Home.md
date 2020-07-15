@@ -1,5 +1,5 @@
 
-Gather data from a Collector ([[Filesystem|Collector - FileSystem]], [[MySQL|Collector - MySQL]]) and send to a Target ([[Filesystem|Target - FileSystem]], [[Firebase|Target - Firebase]])
+Gather data from a Collector ([[Filesystem|Collector - FileSystem]], [[MySQL|Collector - MySQL]]) and send to a Target ([[Filesystem|Target - FileSystem]], [[Firebase|Target - Firebase]], [[FileStation|Target - FileStation]])
 
     dlid-backup 
       run|preview|dry-run
